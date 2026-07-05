@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Project page for A Perception-Manipulation Robotics System for Food Cutting">
+  <meta property="og:title" content="A Perception-Manipulation Robotics System for Food Cutting"/>
+  <meta property="og:description" content="A robotic food-cutting system that uses trial cuts to select an appropriate knife and reinforcement learning to adapt cutting force and sawing speed."/>
+  <meta property="og:url" content="https://robotproject8.github.io/robocutting/"/>
+  <meta property="og:image" content="static/images/teaser.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+
+  <meta name="twitter:title" content="A Perception-Manipulation Robotics System for Food Cutting">
+  <meta name="twitter:description" content="A robotic food-cutting system that uses trial cuts to select an appropriate knife and reinforcement learning to adapt cutting force and sawing speed.">
+  <meta name="twitter:image" content="static/images/teaser.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="keywords" content="robotic cutting, food manipulation, cooking robots, reinforcement learning, knife selection">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>A Perception-Manipulation Robotics System for Food Cutting</title>
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">A Perception-Manipulation Robotics System for Food Cutting</h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://luoxinyuan.github.io/" target="_blank">Xinyuan Luo</a><sup>1</sup>,
+            </span>
+            <span class="author-block">
+              <a href="https://cs.illinois.edu/about/people/all-faculty/yuanwz" target="_blank">Wenzhen Yuan</a><sup>1</sup>
+            </span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>University of Illinois Urbana-Champaign</span>
+          </div>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="static/pdfs/robocutting26.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://youtu.be/GDqM21fm6qY?si=2yRx7FI_uTlv6Wuc" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fab fa-youtube"></i></span>
+                  <span>Video</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <span class="button is-normal is-rounded is-light">
+                  <span class="icon"><i class="ai ai-arxiv"></i></span>
+                  <span>arXiv Coming Soon</span>
+                </span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <img src="static/images/teaser.png" alt="RoboCutting system teaser" style="display: block; max-width: 82%; margin: 0 auto;">
+    </div>
+  </div>
+</section>
+
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Food cutting is a fundamental skill for cooking robots, but different foods require different strategies and sometimes different tools. This work presents a perception-manipulation framework for robotic food cutting. The system first performs trial cuts with predefined motions to infer food properties from force data and select between a fruit knife and a serrated knife. It then uses an adaptive reinforcement learning controller to tune the target downward force and sawing speed during cutting, balancing speed and energy efficiency. In experiments, the knife selection module achieved a 100% success rate on unseen foods, and the adaptive controller produced performance comparable to human operators while outperforming fixed policies in reward.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Video</h2>
+      <div class="publication-video">
+        <iframe src="https://www.youtube.com/embed/GDqM21fm6qY?si=2yRx7FI_uTlv6Wuc&amp;rel=0" title="RoboCutting 26 video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">System Overview</h2>
+      <div class="content has-text-justified">
+        <p>
+          The robot begins with trial cuts that collect force readings in the sawing and downward directions. These measurements are used to classify whether the food should be cut with a fruit knife or a serrated knife. After knife selection, the system executes the cutting task using a reinforcement learning policy that outputs the target vertical force and sawing speed for the low-level controller.
+        </p>
+      </div>
+      <img src="static/images/pipeline.png" alt="RoboCutting perception-manipulation pipeline">
+    </div>
+  </div>
+</section>
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Experimental Setup</h2>
+      <div class="content has-text-justified">
+        <p>
+          The platform uses a UR5e robot arm with a wrist-mounted force/torque sensor and an easy-switch knife mount that holds both a fruit knife and a serrated knife. A sliding vise secures the food during cutting. A separate human evaluation setup records force and motion from human cutting trials for comparison.
+        </p>
+      </div>
+      <img src="static/images/setup.png" alt="Robot and human evaluation setup" style="display: block; max-width: 72%; margin: 0 auto;">
+    </div>
+  </div>
+</section>
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Food Dataset</h2>
+      <div class="content has-text-justified">
+        <p>
+          The experiments cover foods with a wide range of physical properties, from soft items such as tofu to hard items such as sweet potato. The dataset supports both knife-selection classification and cutting-policy evaluation across foods assigned to fruit-knife and serrated-knife categories.
+        </p>
+      </div>
+      <img src="static/images/dataset.png" alt="Food dataset used for knife selection and cutting experiments">
+    </div>
+  </div>
+</section>
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Adaptive Cutting Controller</h2>
+      <div class="content has-text-justified">
+        <p>
+          The low-level controller tracks two interpretable parameters: target downward force and sawing speed. The reinforcement learning controller observes force and velocity feedback and updates these parameters online. The reward encourages downward cutting progress while penalizing mechanical work, allowing the policy to refine chopping and sawing behaviors from real robot interaction.
+        </p>
+      </div>
+      <div class="columns is-vcentered">
+        <div class="column">
+          <img src="static/images/rl_controller.png" alt="Reinforcement learning controller pipeline">
+        </div>
+        <div class="column">
+          <img src="static/images/RL_training.png" alt="Learned policy distribution across foods">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3">Results</h2>
+      <div class="content has-text-justified">
+        <p>
+          The trial-cut classifier selected the correct knife for unseen foods with 100% success in validation. In cutting experiments, the RL controller achieved the highest reward across most foods and showed comparable cutting efficiency to fixed policies and human trials. The learned policies often converged to interpretable modes, primarily chopping with high downward force or sawing with high speed.
+        </p>
+      </div>
+      <div class="columns is-vcentered">
+        <div class="column">
+          <img src="static/images/result1.png" alt="RoboCutting result figure 1">
+        </div>
+        <div class="column">
+          <img src="static/images/result2.png" alt="RoboCutting result figure 2">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <h2 class="title">Paper</h2>
+      <iframe src="static/pdfs/robocutting26.pdf" width="100%" height="950"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@inproceedings{luo2026robocutting,
+  author = {Luo, Xinyuan and Yuan, Wenzhen},
+  title = {A Perception-Manipulation Robotics System for Food Cutting},
+  booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year = {2026}
+}</code></pre>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>, adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
